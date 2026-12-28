@@ -1,8 +1,8 @@
 class Tuckle < Formula
   desc "Live activities in your Mac's notch for commands, scripts and coding agents"
   homepage "https://github.com/Muhammad-AnasKhan/tuckle"
-  url "https://github.com/Muhammad-AnasKhan/tuckle/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "76ddfb9d5442260de9e4ace1f7a2d4846be0f147aa7d797a5acc6d1a90bea6fe"
+  url "https://github.com/Muhammad-AnasKhan/tuckle/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "e942a56a27fad9a901a705060b7341d93cfff25abc28224aa193b60d8ebd552e"
   license "MIT"
 
   depends_on xcode: ["15.3", :build]
